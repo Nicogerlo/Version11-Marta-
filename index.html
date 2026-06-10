@@ -487,28 +487,13 @@ Así que no te preocupes por cómo estoy estos días. Solo significa que estoy m
                     .replace(/[¿?¡!.,;:'"()]/g, '').replace(/\s+/g, ' ').trim();
             }
 
-            function cargarProgreso() {
-                try {
-                    const guardado = localStorage.getItem(STORAGE_KEY);
-                    if (guardado) {
-                        const datos = JSON.parse(guardado);
-                        paradasResueltas = datos.paradasResueltas || {};
-                        paradaActual = datos.paradaActual || 1;
-                    }
-                } catch (e) {
-                    paradasResueltas = {};
-                    paradaActual = 1;
-                }
-            }
+          function cargarProgreso() {
+    paradasResueltas = {};
+    paradaActual = 1;
+} 
 
-            function guardarProgreso() {
-                try {
-                    localStorage.setItem(STORAGE_KEY, JSON.stringify({
-                        paradasResueltas: paradasResueltas,
-                        paradaActual: paradaActual
-                    }));
-                } catch (e) {}
-            }
+         function guardarProgreso() {
+}  
 
             function actualizarLinea() {
                 const resueltas = Object.keys(paradasResueltas).length;
